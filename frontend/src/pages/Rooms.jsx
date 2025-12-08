@@ -1,10 +1,10 @@
-import React from "react";
-import { Link } from "react-router";
-import rooms from "../data/rooms";
+import React from 'react';
+import { Link } from 'react-router';
+import rooms from '../data/rooms';
 
 export default function Rooms() {
   return (
-    <div className="max-w-6xl mx-auto px-4 py-10">
+    <div className="max-w-6xl mx-auto px-4 pt-20 pb-10">
       <h2 className="text-3xl font-bold mb-6">Available Rooms</h2>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -21,9 +21,7 @@ export default function Rooms() {
 
             <h3 className="text-xl font-bold mt-3">{room.title}</h3>
             <p className="text-gray-600">{room.description}</p>
-            <p className="text-lg font-semibold mt-2">
-              ₹ {room.price} / night
-            </p>
+            <p className="text-lg font-semibold mt-2">₹ {room.price} / night</p>
 
             <Link
               to={`/booking/${room.id}`}
